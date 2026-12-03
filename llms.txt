@@ -1,0 +1,8 @@
+# vestitiperanimali.it
+
+> Guida alle taglie e confronto prezzi di vestiti per cani e gatti (cappottini, maglioni, impermeabili, pettorine) nei negozi online italiani. Gratuito, senza registrazione.
+
+## Pagine
+- [Confronto prezzi](https://vestitiperanimali.it/): cappottini, maglioni, impermeabili e pettorine per cani e gatti, con il prezzo dei vari negozi.
+- [Guida alle taglie](https://vestitiperanimali.it/guida-taglie): come misurare dorso e torace, tabella taglie e misure medie di 25 razze di cane e del gatto.
+- [Link di affiliazione](https://vestitiperanimali.it/link-affiliati): come guadagna il sito.
